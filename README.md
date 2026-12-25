@@ -17,32 +17,23 @@
 
 ## 安装
 
-以 Claude Code 的**用户级**安装为例，将整个仓库克隆到 skills 目录：
+将仓库安装到当前用户的共享 skills 目录，供本机支持 [Agent Skills](https://agentskills.io/specification) 且读取该目录的 Agent 在所有项目中使用：
 
 ```bash
-mkdir -p ~/.claude/skills
-git clone https://github.com/parksben/technical-doc-collaboration-skill.git ~/.claude/skills/technical-doc-collaboration-skill
+mkdir -p ~/.agents/skills
+git clone https://github.com/parksben/technical-doc-collaboration-skill.git ~/.agents/skills/technical-doc-collaboration-skill
 ```
 
-如需只在某个项目使用，在该项目根目录运行：
-
-```bash
-mkdir -p .claude/skills
-git clone https://github.com/parksben/technical-doc-collaboration-skill.git .claude/skills/technical-doc-collaboration-skill
-```
-
-其他支持 Agent Skills 的工具，请将**整个仓库目录**放到其识别的 skills 位置；需要同时保留 `SKILL.md`、`references/` 和 `assets/`。更新已安装版本可在该目录执行 `git pull`。
+`~/.agents/skills/` 是跨工具共享的用户级约定；如果某个 Agent 未自动扫描该目录，需要在该工具中启用该路径或按其安装说明配置。保留整个仓库目录（含 `SKILL.md`、`references/` 和 `assets/`）；更新时在安装目录执行 `git pull`。
 
 ## 使用
 
-在支持 Skill 的 Agent 中直接提出任务，例如：“帮我写一份技术选型论证，先确认需要哪些背景和实验数据”或“按汇报口径检查这份技术方案的结论与图表是否一致”。Agent 会依据 `SKILL.md` 的流程，按需读取 `references/` 中的细则；技术方案也可参考 `assets/technical-proposal-template.md`。具体的手动触发方式取决于所用工具。
+在支持 Skill 的 Agent 中直接提出任务，例如：“帮我写一份技术选型论证，先确认需要哪些背景和实验数据”或“按汇报口径检查这份技术方案的结论与图表是否一致”。Agent 会依据 `SKILL.md` 的流程，按需读取 `references/` 中的细则；起草提纲时可参考 `assets/document-outline-examples.md`，按实际内容调整章节。具体的手动触发方式取决于所用工具。
 
 ## 卸载
 
-删除安装时克隆的 Skill 目录即可。例如按上方用户级方式安装时：
+删除安装时克隆的 Skill 目录即可：
 
 ```bash
-rm -rf ~/.claude/skills/technical-doc-collaboration-skill
+rm -rf ~/.agents/skills/technical-doc-collaboration-skill
 ```
-
-如果安装在项目级或其他工具的 skills 目录，只删除对应的 `technical-doc-collaboration-skill` 目录。

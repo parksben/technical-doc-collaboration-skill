@@ -12,7 +12,7 @@ description: 与用户协作撰写、评审和迭代技术文档，包括技术�
 - 从零起草、重构、推进评审：读 [协作流程](references/workflow.md)。
 - 确定内容结构、用词、论证质量：读 [文档规范](references/document-standards.md)。
 - 选择图形、图表、表格、代码与排版方式：读 [视觉表达](references/visuals-and-layout.md)。
-- 需要初始骨架时使用 [技术方案模板](assets/technical-proposal-template.md)；只保留适合当前文档的章节。
+- 需要起草提纲时参考 [不同类型文档的提纲示例](assets/document-outline-examples.md)；先按读者目标选择，再合并或删减，示例不是固定模板。
 
 ## 默认工作方式
 
