@@ -1,6 +1,6 @@
 # 技术文档协作 Skill
 
-一个遵循 [Agent Skills 规范](https://agentskills.io/specification) 的 Skill，指导 Agent 与用户共同撰写、评审和迭代技术方案、实验论证、过程复盘等技术文档。重点是先把问题与证据弄清楚，再写出适合汇报和分享的文档。
+一个遵循 [Agent Skills 规范](https://agentskills.io/specification) 的 Skill，指导 Agent 与用户共同撰写、评审和迭代技术调研、方案、实验论证、过程复盘等文档。重点是先把问题与证据弄清楚，再写出适合目标读者使用的文档。
 
 ## 解决什么问题
 
