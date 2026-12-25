@@ -28,7 +28,7 @@ git clone https://github.com/parksben/technical-doc-collaboration-skill.git ~/.a
 
 ## 使用
 
-在支持 Skill 的 Agent 中直接提出任务，例如：“帮我写一份技术选型论证，先确认需要哪些背景和实验数据”或“按汇报口径检查这份技术方案的结论与图表是否一致”。Agent 会依据 `SKILL.md` 的流程，按需读取 `references/` 中的细则；起草提纲时可参考 `assets/document-outline-examples.md`，按实际内容调整章节。具体的手动触发方式取决于所用工具。
+在支持 Skill 的 Agent 中直接提出任务，例如：“帮我写一份技术选型论证，先确认需要哪些背景和实验数据”或“按汇报口径检查这份技术方案的结论与图表是否一致”。Agent 会依据 `SKILL.md` 的流程，按需读取 `references/` 中的细则；`assets/document-outline-examples.md` 提供不同场景的组织思路，不规定章节或篇幅。具体的手动触发方式取决于所用工具。
 
 ## 卸载
 
