@@ -24,11 +24,11 @@ mkdir -p ~/.agents/skills
 git clone https://github.com/parksben/technical-doc-collaboration-skill.git ~/.agents/skills/technical-doc-collaboration-skill
 ```
 
-`~/.agents/skills/` 是跨工具共享的用户级约定；如果某个 Agent 未自动扫描该目录，需要在该工具中启用该路径或按其安装说明配置。保留整个仓库目录（含 `SKILL.md`、`references/` 和 `assets/`）；更新时在安装目录执行 `git pull`。
+`~/.agents/skills/` 是跨工具共享的用户级约定；如果某个 Agent 未自动扫描该目录，需要在该工具中启用该路径或按其安装说明配置。保留整个仓库目录（含 `SKILL.md` 和 `references/`）；更新时在安装目录执行 `git pull`。
 
 ## 使用
 
-在支持 Skill 的 Agent 中直接提出任务，例如：“帮我写一份技术选型论证，先确认需要哪些背景和实验数据”或“按汇报口径检查这份技术方案的结论与图表是否一致”。Agent 会依据 `SKILL.md` 的流程，按需读取 `references/` 中的细则；`assets/document-outline-examples.md` 提供不同场景的组织思路，不规定章节或篇幅。具体的手动触发方式取决于所用工具。
+在支持 Skill 的 Agent 中直接提出任务，例如：“帮我写一份技术选型论证，先确认需要哪些背景和实验数据”或“按汇报口径检查这份技术方案的结论与图表是否一致”。Agent 会依据 `SKILL.md` 的流程，按需读取 `references/` 中的细则，根据实际目标和材料组织内容。具体的手动触发方式取决于所用工具。
 
 ## 卸载
 
